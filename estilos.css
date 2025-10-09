@@ -27,10 +27,13 @@ body{
 .container{
     display: grid;
     margin: auto;
-    grid-template-columns: 100px 120px 120px;
-    grid-template-rows: 60px 60px 110px 110px 60px;
+    grid-template-columns: 0.8fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 2fr 2fr 1fr;
+    width: 80%;
+    height: 80vh;
     grid-gap: 10px;
-    justify-self: center;
+    justify-content: center;
+
 }
 
 .turquoise{
@@ -38,6 +41,7 @@ body{
     grid-column-start: 1;
     grid-column-end: -1;
     background-color: var(--turquoise);
+    align-content: center;
 }
 
 .mint{
